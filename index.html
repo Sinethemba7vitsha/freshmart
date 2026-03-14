@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FreshMart — Your Daily Market</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/cart.css">
+<link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+
+<input type="checkbox" id="cart-toggle">
+<label class="cart-overlay" for="cart-toggle"></label>
+
+<div class="cart-sidebar">
+  <div class="cart-header">
+    <div class="cart-title">🛒 Your Cart <span class="cart-title-count">3 items</span></div>
+    <label class="cart-close-label" for="cart-toggle">✕</label>
+  </div>
+  <div class="cart-items">
+    <div class="cart-item"><span class="cart-item-emoji">🥑</span><div class="cart-item-info"><div class="cart-item-name">Hass Avocados</div><div class="cart-item-weight">Pack of 4 · Organic</div><div class="cart-item-bottom"><span class="cart-item-price">R34.99</span><div class="qty-control"><button class="qty-btn">−</button><span class="qty-num">1</span><button class="qty-btn">+</button></div></div></div></div>
+    <div class="cart-item"><span class="cart-item-emoji">🍓</span><div class="cart-item-info"><div class="cart-item-name">Strawberries — Punnet</div><div class="cart-item-weight">250g · Sweet &amp; Ripe</div><div class="cart-item-bottom"><span class="cart-item-price">R24.99</span><div class="qty-control"><button class="qty-btn">−</button><span class="qty-num">2</span><button class="qty-btn">+</button></div></div></div></div>
+    <div class="cart-item"><span class="cart-item-emoji">🥐</span><div class="cart-item-info"><div class="cart-item-name">Butter Croissants</div><div class="cart-item-weight">6-pack · Baked Fresh</div><div class="cart-item-bottom"><span class="cart-item-price">R44.99</span><div class="qty-control"><button class="qty-btn">−</button><span class="qty-num">1</span><button class="qty-btn">+</button></div></div></div></div>
+  </div>
+  <div class="cart-footer">
+    <div class="cart-summary-row"><span>Subtotal</span><span>R129.96</span></div>
+    <div class="cart-summary-row"><span>Delivery</span><span style="color:var(--green);font-weight:600;">FREE</span></div>
+    <div class="cart-summary-row total"><span>Total</span><span>R129.96</span></div>
+    <div class="free-delivery-note">🚚 You qualify for free delivery!</div>
+    <button class="checkout-btn">Proceed to Checkout →</button>
+    <label class="continue-label" for="cart-toggle">← Continue Shopping</label>
+  </div>
+</div>
+
+<div class="topbar">
+  <div class="topbar-marquee"><span>🚚 Free delivery on orders over R250 &nbsp;&nbsp;|&nbsp;&nbsp; 🎁 Use code FRESH15 for 15% off your first order &nbsp;&nbsp;|&nbsp;&nbsp; ⏰ Same-day delivery before 2PM &nbsp;&nbsp;|&nbsp;&nbsp; 🌿 New: Organic Range now live &nbsp;&nbsp;|&nbsp;&nbsp; 💳 Buy now, pay later with PayFlex</span></div>
+  <div class="topbar-links"><a href="#">Store Locator</a><a href="#">Track Order</a><a href="#">Help</a></div>
+</div>
+
+<header>
+  <div class="header-inner">
+    <a href="index.html" class="logo"><div class="logo-icon">🌿</div><div><div class="logo-text">FreshMart</div><div class="logo-sub">Your Daily Market</div></div></a>
+    <div class="search-wrap"><span class="search-icon">🔍</span><input type="text" placeholder="Search for fruits, veggies, snacks, drinks…"><button class="search-btn">Search</button></div>
+    <div class="header-actions">
+      <button class="icon-btn"><span>📍</span><span class="lbl">Delivery</span></button>
+      <button class="icon-btn"><span>👤</span><span class="lbl">Account</span></button>
+      <button class="icon-btn" style="position:relative;"><span>🤍</span><span class="lbl">Wishlist</span><span class="notif-badge">4</span></button>
+      <label class="cart-label" for="cart-toggle">🛒 Cart <span class="cart-badge-count">3</span></label>
+    </div>
+  </div>
+  <nav class="main-nav"><div class="nav-inner">
+    <a href="index.html"         class="nav-item active">🏠 Home</a>
+    <a href="fruits-veg.html"    class="nav-item">🍎 Fruits &amp; Veg</a>
+    <a href="meat.html"          class="nav-item">🥩 Meat &amp; Poultry</a>
+    <a href="dairy.html"         class="nav-item">🥛 Dairy &amp; Eggs</a>
+    <a href="bakery.html"        class="nav-item">🥖 Bakery</a>
+    <a href="beverages.html"     class="nav-item">🧃 Beverages</a>
+    <a href="pantry.html"        class="nav-item">🧂 Pantry</a>
+    <a href="snacks.html"        class="nav-item">🍿 Snacks</a>
+    <a href="frozen.html"        class="nav-item">❄️ Frozen</a>
+    <a href="health-beauty.html" class="nav-item">🧴 Health &amp; Beauty</a>
+    <a href="specials.html"      class="nav-item hot">🔥 Specials</a>
+  </div></nav>
+</header>
+
+<!-- HERO -->
+<div style="max-width:1400px;margin:2rem auto;padding:0 2rem;">
+  <div style="display:grid;grid-template-columns:1fr 340px;gap:1.25rem;">
+    <div class="hero-main">
+      <div class="hero-tag">✨ Weekly Fresh Deals</div>
+      <h1 class="hero-title">Farm-Fresh <em>Goodness</em><br>Delivered to Your Door</h1>
+      <p class="hero-desc">Handpicked seasonal produce, quality meats, and pantry staples — from trusted local farms and suppliers.</p>
+      <div class="hero-cta"><a href="fruits-veg.html" class="btn-primary">🛒 Shop Now</a><a href="specials.html" class="btn-ghost">View Deals →</a></div>
+      <div class="hero-stats">
+        <div class="hero-stat"><strong>8,000+</strong><span>Products</span></div>
+        <div class="hero-stat"><strong>60 min</strong><span>Express Delivery</span></div>
+        <div class="hero-stat"><strong>4.9 ★</strong><span>Rating</span></div>
+      </div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:1.25rem;">
+      <a href="fruits-veg.html" class="hero-card hero-card-1" data-emoji="🥦"><div class="hero-card-label">Now in season</div><div class="hero-card-title">Fresh Organic Greens</div><span class="hero-card-btn">Shop Organics →</span></a>
+      <a href="meat.html"       class="hero-card hero-card-2" data-emoji="🍗"><div class="hero-card-label">Weekend Special</div><div class="hero-card-title">Braai Pack — Save 20%</div><span class="hero-card-btn">Grab the Deal →</span></a>
+    </div>
+  </div>
+</div>
+
+<!-- PROMO STRIP -->
+<div style="max-width:1400px;margin:1.5rem auto;padding:0 2rem;">
+  <div class="promo-strip">
+    <div class="promo-card"><span class="promo-icon">🚚</span><div><strong>Free Delivery</strong><span>Orders over R250</span></div></div>
+    <div class="promo-card"><span class="promo-icon">⚡</span><div><strong>Express 60-min</strong><span>Available in your area</span></div></div>
+    <div class="promo-card"><span class="promo-icon">🌿</span><div><strong>100% Fresh</strong><span>Or your money back</span></div></div>
+    <div class="promo-card"><span class="promo-icon">🏷️</span><div><strong>Price Match</strong><span>We beat any local price</span></div></div>
+  </div>
+</div>
+
+<!-- CATEGORIES -->
+<div style="max-width:1400px;margin:0 auto;padding:0 2rem 2.5rem;">
+  <div class="section-head">
+    <div><h2 class="section-title">Browse by Category</h2><p class="section-subtitle">Over 50 departments, curated fresh daily</p></div>
+    <a href="fruits-veg.html" class="see-all">All Categories →</a>
+  </div>
+  <div class="categories-row">
+    <a href="fruits-veg.html"    class="cat-pill"><div class="cat-icon-wrap">🍎</div><span class="cat-name">Fruits &amp; Veg</span></a>
+    <a href="meat.html"          class="cat-pill"><div class="cat-icon-wrap">🥩</div><span class="cat-name">Meat</span></a>
+    <a href="dairy.html"         class="cat-pill"><div class="cat-icon-wrap">🥛</div><span class="cat-name">Dairy</span></a>
+    <a href="bakery.html"        class="cat-pill"><div class="cat-icon-wrap">🥖</div><span class="cat-name">Bakery</span></a>
+    <a href="beverages.html"     class="cat-pill"><div class="cat-icon-wrap">🧃</div><span class="cat-name">Beverages</span></a>
+    <a href="pantry.html"        class="cat-pill"><div class="cat-icon-wrap">🧂</div><span class="cat-name">Pantry</span></a>
+    <a href="snacks.html"        class="cat-pill"><div class="cat-icon-wrap">🍿</div><span class="cat-name">Snacks</span></a>
+    <a href="frozen.html"        class="cat-pill"><div class="cat-icon-wrap">❄️</div><span class="cat-name">Frozen</span></a>
+    <a href="health-beauty.html" class="cat-pill"><div class="cat-icon-wrap">🧴</div><span class="cat-name">Health</span></a>
+    <a href="specials.html"      class="cat-pill"><div class="cat-icon-wrap">🔥</div><span class="cat-name">Specials</span></a>
+  </div>
+</div>
+
+<!-- FEATURED PRODUCTS -->
+<div style="max-width:1400px;margin:0 auto;padding:0 2rem 2.5rem;">
+  <div class="section-head"><div><h2 class="section-title">Fresh Picks This Week</h2><p class="section-subtitle">Handpicked by our buyers every Monday</p></div><a href="fruits-veg.html" class="see-all">View All →</a></div>
+  <div class="product-grid">
+    <div class="product-card"><div class="product-badges"><span class="badge-pill badge-org">🌿 Organic</span></div><div class="product-wish">🤍</div><div class="product-img-wrap">🥑</div><div class="product-body"><div class="product-cat">Fruits &amp; Veg</div><div class="product-name">Hass Avocados</div><div class="product-weight">Pack of 4 · Ready to eat</div><div class="product-rating"><span class="stars">★★★★★</span><span class="rating-val">4.9</span><span class="rating-cnt">(312)</span></div><div class="product-footer"><div class="product-price"><span class="price-current">R34.99</span><span class="price-old">R42.00</span></div><label class="add-label" for="cart-toggle">+ Add</label></div></div></div>
+    <div class="product-card"><div class="product-badges"><span class="badge-pill badge-sale">🔥 −25%</span></div><div class="product-wish">🤍</div><div class="product-img-wrap">🍓</div><div class="product-body"><div class="product-cat">Fruits &amp; Veg</div><div class="product-name">Strawberries — Punnet</div><div class="product-weight">250g · Sweet &amp; Ripe</div><div class="product-rating"><span class="stars">★★★★★</span><span class="rating-val">4.8</span><span class="rating-cnt">(204)</span></div><div class="product-footer"><div class="product-price"><span class="price-current">R24.99</span><span class="price-old">R33.00</span></div><label class="add-label" for="cart-toggle">+ Add</label></div></div></div>
+    <div class="product-card"><div class="product-badges"><span class="badge-pill badge-new">✨ New</span></div><div class="product-wish">🤍</div><div class="product-img-wrap">🥩</div><div class="product-body"><div class="product-cat">Meat &amp; Poultry</div><div class="product-name">Grass-Fed Beef Mince</div><div class="product-weight">500g · Extra Lean</div><div class="product-rating"><span class="stars">★★★★☆</span><span class="rating-val">4.6</span><span class="rating-cnt">(89)</span></div><div class="product-footer"><div class="product-price"><span class="price-current">R79.99</span></div><label class="add-label" for="cart-toggle">+ Add</label></div></div></div>
+    <div class="product-card"><div class="product-badges"><span class="badge-pill badge-hot">🌶 Hot</span></div><div class="product-wish">🤍</div><div class="product-img-wrap">🥐</div><div class="product-body"><div class="product-cat">Bakery</div><div class="product-name">Butter Croissants</div><div class="product-weight">6-pack · Baked Fresh</div><div class="product-rating"><span class="stars">★★★★★</span><span class="rating-val">5.0</span><span class="rating-cnt">(541)</span></div><div class="product-footer"><div class="product-price"><span class="price-current">R44.99</span><span class="price-old">R52.00</span></div><label class="add-label" for="cart-toggle">+ Add</label></div></div></div>
+    <div class="product-card"><div class="product-wish">🤍</div><div class="product-img-wrap">🥛</div><div class="product-body"><div class="product-cat">Dairy &amp; Eggs</div><div class="product-name">Full-Cream Milk</div><div class="product-weight">2 litres · Pasteurised</div><div class="product-rating"><span class="stars">★★★★☆</span><span class="rating-val">4.5</span><span class="rating-cnt">(178)</span></div><div class="product-footer"><div class="product-price"><span class="price-current">R22.99</span><span class="price-old">R27.00</span></div><label class="add-label" for="cart-toggle">+ Add</label></div></div></div>
+    <div class="product-card"><div class="product-badges"><span class="badge-pill badge-org">🌿 Organic</span></div><div class="product-wish">🤍</div><div class="product-img-wrap">🫐</div><div class="product-body"><div class="product-cat">Fruits &amp; Veg</div><div class="product-name">Wild Blueberries</div><div class="product-weight">125g · Antioxidant Rich</div><div class="product-rating"><span class="stars">★★★★★</span><span class="rating-val">4.9</span><span class="rating-cnt">(267)</span></div><div class="product-footer"><div class="product-price"><span class="price-current">R39.99</span></div><label class="add-label" for="cart-toggle">+ Add</label></div></div></div>
+    <div class="product-card"><div class="product-wish">🤍</div><div class="product-img-wrap">🧀</div><div class="product-body"><div class="product-cat">Dairy &amp; Eggs</div><div class="product-name">Mature Cheddar Block</div><div class="product-weight">400g · Extra Mature</div><div class="product-rating"><span class="stars">★★★★☆</span><span class="rating-val">4.7</span><span class="rating-cnt">(133)</span></div><div class="product-footer"><div class="product-price"><span class="price-current">R59.99</span><span class="price-old">R69.00</span></div><label class="add-label" for="cart-toggle">+ Add</label></div></div></div>
+    <div class="product-card"><div class="product-badges"><span class="badge-pill badge-sale">🔥 −30%</span></div><div class="product-wish">🤍</div><div class="product-img-wrap">🍗</div><div class="product-body"><div class="product-cat">Meat &amp; Poultry</div><div class="product-name">Chicken Drumsticks</div><div class="product-weight">1kg · Free Range</div><div class="product-rating"><span class="stars">★★★★★</span><span class="rating-val">4.8</span><span class="rating-cnt">(391)</span></div><div class="product-footer"><div class="product-price"><span class="price-current">R49.99</span><span class="price-old">R71.00</span></div><label class="add-label" for="cart-toggle">+ Add</label></div></div></div>
+  </div>
+</div>
+
+<!-- FLASH BANNER -->
+<div style="max-width:1400px;margin:0 auto;padding:0 2rem 2.5rem;">
+  <div class="flash-banner">
+    <div><div class="flash-tag">⏳ Flash Sale — Ends Tonight</div><h2 class="flash-title">Fresh <em>Fruit Boxes</em> At Half Price</h2><p class="flash-desc">Our signature seasonal fruit boxes — packed with the best of the week's harvest. Limited stock.</p><a href="specials.html" class="flash-cta">🛒 Claim Your Box Now</a></div>
+    <div><p style="font-size:.78rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-lt);margin-bottom:.9rem;">Sale Ends In</p><div class="countdown"><div class="cd-box"><strong>04</strong><span>Hours</span></div><div class="cd-box"><strong>22</strong><span>Mins</span></div><div class="cd-box"><strong>09</strong><span>Secs</span></div></div></div>
+  </div>
+</div>
+
+<!-- DEALS -->
+<div style="max-width:1400px;margin:0 auto;padding:0 2rem 2.5rem;">
+  <div class="section-head"><div><h2 class="section-title">Today's Best Deals</h2><p class="section-subtitle">Prices valid for today only</p></div><a href="specials.html" class="see-all">All Deals →</a></div>
+  <div class="deals-grid">
+    <div class="deal-card"><span class="deal-emoji">🫒</span><div class="deal-body"><div class="deal-cat">Pantry</div><div class="deal-name">Extra Virgin Olive Oil</div><div class="deal-weight">500ml · Cold Pressed</div><div class="deal-prices"><span class="deal-price-new">R89.99</span><span class="deal-price-old">R129.00</span><span class="deal-save">−30%</span></div></div><label class="deal-add" for="cart-toggle">+</label></div>
+    <div class="deal-card"><span class="deal-emoji">🥚</span><div class="deal-body"><div class="deal-cat">Dairy &amp; Eggs</div><div class="deal-name">Free-Range Eggs</div><div class="deal-weight">18-pack · Size L</div><div class="deal-prices"><span class="deal-price-new">R54.99</span><span class="deal-price-old">R74.00</span><span class="deal-save">−26%</span></div></div><label class="deal-add" for="cart-toggle">+</label></div>
+    <div class="deal-card"><span class="deal-emoji">🍞</span><div class="deal-body"><div class="deal-cat">Bakery</div><div class="deal-name">Sourdough Loaf</div><div class="deal-weight">800g · Stone-baked</div><div class="deal-prices"><span class="deal-price-new">R32.99</span><span class="deal-price-old">R44.00</span><span class="deal-save">−25%</span></div></div><label class="deal-add" for="cart-toggle">+</label></div>
+    <div class="deal-card"><span class="deal-emoji">🥬</span><div class="deal-body"><div class="deal-cat">Fruits &amp; Veg</div><div class="deal-name">Baby Spinach Bag</div><div class="deal-weight">200g · Washed &amp; Ready</div><div class="deal-prices"><span class="deal-price-new">R18.99</span><span class="deal-price-old">R26.00</span><span class="deal-save">−27%</span></div></div><label class="deal-add" for="cart-toggle">+</label></div>
+    <div class="deal-card"><span class="deal-emoji">🍫</span><div class="deal-body"><div class="deal-cat">Snacks</div><div class="deal-name">Dark Chocolate 70%</div><div class="deal-weight">3×100g · Premium</div><div class="deal-prices"><span class="deal-price-new">R49.99</span><span class="deal-price-old">R72.00</span><span class="deal-save">−31%</span></div></div><label class="deal-add" for="cart-toggle">+</label></div>
+    <div class="deal-card"><span class="deal-emoji">🧴</span><div class="deal-body"><div class="deal-cat">Health</div><div class="deal-name">Greek Yoghurt</div><div class="deal-weight">1kg · Plain &amp; Creamy</div><div class="deal-prices"><span class="deal-price-new">R44.99</span><span class="deal-price-old">R62.00</span><span class="deal-save">−28%</span></div></div><label class="deal-add" for="cart-toggle">+</label></div>
+  </div>
+</div>
+
+<!-- BUNDLES -->
+<div style="max-width:1400px;margin:0 auto;padding:0 2rem 2.5rem;">
+  <div class="section-head"><div><h2 class="section-title">Value Bundles</h2><p class="section-subtitle">Save more when you bundle</p></div></div>
+  <div class="bundle-grid">
+    <div class="bundle-card"><div class="bundle-emoji">🥗</div><div class="bundle-name">Salad Starter Box</div><div class="bundle-desc">Everything you need for a week of fresh, vibrant salads.</div><div class="bundle-items"><span class="bundle-tag">🥬 Mixed Leaves</span><span class="bundle-tag">🍅 Tomatoes</span><span class="bundle-tag">🥒 Cucumber</span><span class="bundle-tag">🫒 Olives</span></div><div class="bundle-price-row"><span class="bundle-price">R119</span><span class="bundle-was">R159</span></div><label class="bundle-btn" for="cart-toggle">Add Bundle to Cart</label></div>
+    <div class="bundle-card featured"><div class="bundle-emoji">🍳</div><div class="bundle-name">Breakfast Essentials</div><div class="bundle-desc">Everything for a proper full breakfast every morning.</div><div class="bundle-items"><span class="bundle-tag">🥚 Eggs</span><span class="bundle-tag">🥓 Bacon</span><span class="bundle-tag">🍞 Sourdough</span><span class="bundle-tag">🧈 Butter</span><span class="bundle-tag">🧃 OJ</span></div><div class="bundle-price-row"><span class="bundle-price">R189</span><span class="bundle-was">R259</span></div><label class="bundle-btn" for="cart-toggle">Add Bundle to Cart</label></div>
+    <div class="bundle-card"><div class="bundle-emoji">🔥</div><div class="bundle-name">Weekend Braai Pack</div><div class="bundle-desc">Premium cuts and all the sides for the perfect South African braai.</div><div class="bundle-items"><span class="bundle-tag">🥩 Beef Ribs</span><span class="bundle-tag">🍗 Chicken</span><span class="bundle-tag">🌽 Mielies</span><span class="bundle-tag">🧄 Garlic Bread</span></div><div class="bundle-price-row"><span class="bundle-price">R349</span><span class="bundle-was">R489</span></div><label class="bundle-btn" for="cart-toggle">Add Bundle to Cart</label></div>
+  </div>
+</div>
+
+<!-- REVIEWS -->
+<div style="background:var(--white);padding:2.5rem 0;">
+  <div style="max-width:1400px;margin:0 auto;padding:0 2rem;">
+    <div class="section-head"><div><h2 class="section-title">What Our Customers Say</h2><p class="section-subtitle">Over 40,000 five-star reviews and counting</p></div></div>
+    <div class="reviews-grid">
+      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"The produce is genuinely the freshest I've ever had delivered. Avocados perfectly ripe, strawberries lasted all week!"</p><div class="reviewer"><div class="reviewer-avatar">👩</div><div><div class="reviewer-name">Thandi M.</div><div class="reviewer-info">Johannesburg · Verified Buyer</div></div></div></div>
+      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"Super fast delivery and everything was packed beautifully. The breakfast bundle is now a weekly staple in our home!"</p><div class="reviewer"><div class="reviewer-avatar">👨</div><div><div class="reviewer-name">James K.</div><div class="reviewer-info">Cape Town · Verified Buyer</div></div></div></div>
+      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"Didn't think online grocery shopping could feel this premium. The free delivery saved me on my monthly order!"</p><div class="reviewer"><div class="reviewer-avatar">👩</div><div><div class="reviewer-name">Priya S.</div><div class="reviewer-info">Durban · Verified Buyer</div></div></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- NEWSLETTER -->
+<div style="max-width:1400px;margin:2.5rem auto;padding:0 2rem;">
+  <div class="newsletter-inner"><div><h2 class="nl-title">Get Fresh Deals in Your Inbox</h2><p class="nl-desc">Subscribe and get exclusive deals, seasonal recipes, and 10% off your next order.</p></div><div><div class="nl-form"><input class="nl-input" type="email" placeholder="Your email address"><button class="nl-btn">Subscribe 🎁</button></div><p class="nl-note">🔒 No spam. Unsubscribe anytime.</p></div></div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-main">
+    <div class="footer-brand"><div class="logo"><div class="logo-icon" style="background:rgba(255,255,255,.1);">🌿</div><div><div class="logo-text">FreshMart</div><div class="logo-sub">Your Daily Market</div></div></div><p class="footer-tagline">From local farms to your door — fresh, fast, and fair. We partner with over 200 local suppliers daily.</p><div class="footer-socials"><div class="social-btn">📘</div><div class="social-btn">📸</div><div class="social-btn">🐦</div><div class="social-btn">▶️</div></div></div>
+    <div class="footer-col"><h4>Shop</h4><ul><li><a href="fruits-veg.html">Fruits &amp; Vegetables</a></li><li><a href="meat.html">Meat &amp; Poultry</a></li><li><a href="dairy.html">Dairy &amp; Eggs</a></li><li><a href="bakery.html">Bakery</a></li><li><a href="beverages.html">Beverages</a></li><li><a href="pantry.html">Pantry</a></li><li><a href="frozen.html">Frozen Foods</a></li><li><a href="specials.html">Specials</a></li></ul></div>
+    <div class="footer-col"><h4>Help</h4><ul><li><a href="#">Track My Order</a></li><li><a href="#">Delivery Info</a></li><li><a href="#">Returns</a></li><li><a href="#">Contact Us</a></li><li><a href="#">FAQs</a></li></ul></div>
+    <div class="footer-col"><h4>About</h4><ul><li><a href="#">About FreshMart</a></li><li><a href="#">Our Suppliers</a></li><li><a href="#">Sustainability</a></li><li><a href="#">Careers</a></li><li><a href="#">Privacy Policy</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 FreshMart (Pty) Ltd. All rights reserved.</span><div class="footer-payments"><span style="font-size:.8rem;margin-right:.3rem;">We accept:</span><span class="pay-chip">VISA</span><span class="pay-chip">Mastercard</span><span class="pay-chip">PayFast</span><span class="pay-chip">EFT</span><span class="pay-chip">PayFlex</span></div></div>
+</footer>
+
+</body>
+</html>

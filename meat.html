@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meat &amp; Poultry — FreshMart</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/cart.css">
+</head>
+<body>
+
+<input type="checkbox" id="cart-toggle">
+<label class="cart-overlay" for="cart-toggle"></label>
+
+<div class="cart-sidebar">
+  <div class="cart-header">
+    <div class="cart-title">🛒 Your Cart <span class="cart-title-count">3 items</span></div>
+    <label class="cart-close-label" for="cart-toggle">✕</label>
+  </div>
+  <div class="cart-items">
+    <div class="cart-item"><span class="cart-item-emoji">🥑</span><div class="cart-item-info"><div class="cart-item-name">Hass Avocados</div><div class="cart-item-weight">Pack of 4 · Organic</div><div class="cart-item-bottom"><span class="cart-item-price">R34.99</span><div class="qty-control"><button class="qty-btn">−</button><span class="qty-num">1</span><button class="qty-btn">+</button></div></div></div></div>
+    <div class="cart-item"><span class="cart-item-emoji">🍓</span><div class="cart-item-info"><div class="cart-item-name">Strawberries — Punnet</div><div class="cart-item-weight">250g · Sweet &amp; Ripe</div><div class="cart-item-bottom"><span class="cart-item-price">R24.99</span><div class="qty-control"><button class="qty-btn">−</button><span class="qty-num">2</span><button class="qty-btn">+</button></div></div></div></div>
+    <div class="cart-item"><span class="cart-item-emoji">🥐</span><div class="cart-item-info"><div class="cart-item-name">Butter Croissants</div><div class="cart-item-weight">6-pack · Baked Fresh</div><div class="cart-item-bottom"><span class="cart-item-price">R44.99</span><div class="qty-control"><button class="qty-btn">−</button><span class="qty-num">1</span><button class="qty-btn">+</button></div></div></div></div>
+  </div>
+  <div class="cart-footer">
+    <div class="cart-summary-row"><span>Subtotal</span><span>R129.96</span></div>
+    <div class="cart-summary-row"><span>Delivery</span><span style="color:var(--green);font-weight:600;">FREE</span></div>
+    <div class="cart-summary-row total"><span>Total</span><span>R129.96</span></div>
+    <div class="free-delivery-note">🚚 You qualify for free delivery!</div>
+    <button class="checkout-btn">Proceed to Checkout →</button>
+    <label class="continue-label" for="cart-toggle">← Continue Shopping</label>
+  </div>
+</div>
+
+<div class="topbar">
+  <div class="topbar-marquee"><span>🚚 Free delivery on orders over R250 &nbsp;&nbsp;|&nbsp;&nbsp; 🎁 Code FRESH15 — 15% off first order &nbsp;&nbsp;|&nbsp;&nbsp; ⏰ Same-day delivery before 2PM &nbsp;&nbsp;|&nbsp;&nbsp; 🌿 Organic Range now live &nbsp;&nbsp;|&nbsp;&nbsp; 💳 PayFlex available</span></div>
+  <div class="topbar-links"><a href="#">Store Locator</a><a href="#">Track Order</a><a href="#">Help</a></div>
+</div>
+
+<header>
+  <div class="header-inner">
+    <a href="index.html" class="logo"><div class="logo-icon">🌿</div><div><div class="logo-text">FreshMart</div><div class="logo-sub">Your Daily Market</div></div></a>
+    <div class="search-wrap"><span class="search-icon">🔍</span><input type="text" placeholder="Search for fruits, veggies, snacks, drinks…"><button class="search-btn">Search</button></div>
+    <div class="header-actions">
+      <button class="icon-btn"><span>📍</span><span class="lbl">Delivery</span></button>
+      <button class="icon-btn"><span>👤</span><span class="lbl">Account</span></button>
+      <button class="icon-btn" style="position:relative;"><span>🤍</span><span class="lbl">Wishlist</span><span class="notif-badge">4</span></button>
+      <label class="cart-label" for="cart-toggle">🛒 Cart <span class="cart-badge-count">3</span></label>
+    </div>
+  </div>
+  <nav class="main-nav"><div class="nav-inner">
+    <a href="index.html" class="nav-item">🏠 Home</a>
+    <a href="fruits-veg.html" class="nav-item">🍎 Fruits &amp; Veg</a>
+    <a href="meat.html" class="nav-item active">🥩 Meat &amp; Poultry</a>
+    <a href="dairy.html" class="nav-item">🥛 Dairy &amp; Eggs</a>
+    <a href="bakery.html" class="nav-item">🥖 Bakery</a>
+    <a href="beverages.html" class="nav-item">🧃 Beverages</a>
+    <a href="pantry.html" class="nav-item">🧂 Pantry</a>
+    <a href="snacks.html" class="nav-item">🍿 Snacks</a>
+    <a href="frozen.html" class="nav-item">❄️ Frozen</a>
+    <a href="health-beauty.html" class="nav-item">🧴 Health &amp; Beauty</a>
+    <a href="specials.html" class="nav-item hot">🔥 Specials</a>
+  </div></nav>
+</header>
+
+<div class="page-hero" data-emoji="🥩">
+  <div class="page-hero-inner">
+    <div class="page-hero-breadcrumb"><a href="index.html">Home</a> › <span>Meat &amp; Poultry</span></div>
+    <h1 class="page-hero-title">Meat &amp; Poultry</h1>
+    <p class="page-hero-sub">Premium cuts, free-range, grass-fed — from trusted local farms</p>
+  </div>
+</div>
+
+<div class="page-wrap">
+  <div class="filter-bar">
+    <span class="filter-label">Filter:</span>
+    <span class="filter-chip  active">All</span><span class="filter-chip">Beef</span><span class="filter-chip">Chicken</span><span class="filter-chip">Pork</span><span class="filter-chip">Lamb</span><span class="filter-chip">Braai</span><span class="filter-chip">Free Range</span><span class="filter-chip">On Special</span>
+    <div class="filter-sort">
+      Sort by:
+      <select><option>Recommended</option><option>Price: Low to High</option><option>Price: High to Low</option><option>Best Rated</option><option>Newest</option></select>
+    </div>
+  </div>
+  <div class="product-grid">
+<div class="product-card">
+      <div class="product-badges"><span class="badge-pill badge-new">✨ New</span></div>
+      <div class="product-wish">🤍</div>
+      <div class="product-img-wrap">🥩</div>
+      <div class="product-body">
+        <div class="product-cat">Meat &amp; Poultry</div>
+        <div class="product-name">Grass-Fed Beef Mince</div>
+        <div class="product-weight">500g · Extra Lean</div>
+        <div class="product-rating"><span class="stars">★★★★☆</span><span class="rating-val">4.6</span><span class="rating-cnt">(89)</span></div>
+        <div class="product-footer">
+          <div class="product-price"><span class="price-current">R79.99</span></div>
+          <label class="add-label" for="cart-toggle">+ Add</label>
+        </div>
+      </div>
+    </div>
+<div class="product-card">
+      <div class="product-badges"><span class="badge-pill badge-sale">🔥 −30%</span></div>
+      <div class="product-wish">🤍</div>
+      <div class="product-img-wrap">🍗</div>
+      <div class="product-body">
+        <div class="product-cat">Meat &amp; Poultry</div>
+        <div class="product-name">Chicken Drumsticks</div>
+        <div class="product-weight">1kg · Free Range</div>
+        <div class="product-rating"><span class="stars">★★★★☆</span><span class="rating-val">4.8</span><span class="rating-cnt">(391)</span></div>
+        <div class="product-footer">
+          <div class="product-price"><span class="price-current">R49.99</span><span class="price-old">R71.00</span></div>
+          <label class="add-label" for="cart-toggle">+ Add</label>
+        </div>
+      </div>
+    </div>
+<div class="product-card">
+      
+      <div class="product-wish">🤍</div>
+      <div class="product-img-wrap">🥓</div>
+      <div class="product-body">
+        <div class="product-cat">Meat &amp; Poultry</div>
+        <div class="product-name">Back Bacon Rashers</div>
+        <div class="product-weight">250g · Smoked</div>
+        <div class="product-rating"><span class="stars">★★★★☆</span><span class="rating-val">4.7</span><span class="rating-cnt">(278)</span></div>
+        <div class="product-footer">
+          <div class="product-price"><span class="price-current">R54.99</span><span class="price-old">R65.00</span></div>
+          <label class="add-label" for="cart-toggle">+ Add</label>
+        </div>
+      </div>
+    </div>
+<div class="product-card">
+      
+      <div class="product-wish">🤍</div>
+      <div class="product-img-wrap">🍖</div>
+      <div class="product-body">
+        <div class="product-cat">Meat &amp; Poultry</div>
+        <div class="product-name">Pork Spare Ribs</div>
+        <div class="product-weight">1kg · Marinade Ready</div>
+        <div class="product-rating"><span class="stars">★★★★☆</span><span class="rating-val">4.8</span><span class="rating-cnt">(156)</span></div>
+        <div class="product-footer">
+          <div class="product-price"><span class="price-current">R129.99</span><span class="price-old">R159.00</span></div>
+          <label class="add-label" for="cart-toggle">+ Add</label>
+        </div>
+      </div>
+    </div>
+<div class="product-card">
+      <div class="product-badges"><span class="badge-pill badge-org">🌿 Free Range</span></div>
+      <div class="product-wish">🤍</div>
+      <div class="product-img-wrap">🍗</div>
+      <div class="product-body">
+        <div class="product-cat">Meat &amp; Poultry</div>
+        <div class="product-name">Whole Free-Range Chicken</div>
+        <div class="product-weight">1.4kg avg · Chilled</div>
+        <div class="product-rating"><span class="stars">★★★★☆</span><span class="rating-val">4.9</span><span class="rating-cnt">(443)</span></div>
+        <div class="product-footer">
+          <div class="product-price"><span class="price-current">R89.99</span><span class="price-old">R109.00</span></div>
+          <label class="add-label" for="cart-toggle">+ Add</label>
+        </div>
+      </div>
+    </div>
+<div class="product-card">
+      
+      <div class="product-wish">🤍</div>
+      <div class="product-img-wrap">🥩</div>
+      <div class="product-body">
+        <div class="product-cat">Meat &amp; Poultry</div>
+        <div class="product-name">Beef Sirloin Steak</div>
+        <div class="product-weight">2×200g · Prime Cut</div>
+        <div class="product-rating"><span class="stars">★★★★☆</span><span class="rating-val">4.9</span><span class="rating-cnt">(201)</span></div>
+        <div class="product-footer">
+          <div class="product-price"><span class="price-current">R169.99</span><span class="price-old">R199.00</span></div>
+          <label class="add-label" for="cart-toggle">+ Add</label>
+        </div>
+      </div>
+    </div>
+<div class="product-card">
+      
+      <div class="product-wish">🤍</div>
+      <div class="product-img-wrap">🥩</div>
+      <div class="product-body">
+        <div class="product-cat">Meat &amp; Poultry</div>
+        <div class="product-name">Lamb Chops</div>
+        <div class="product-weight">500g · Karoo</div>
+        <div class="product-rating"><span class="stars">★★★★☆</span><span class="rating-val">4.8</span><span class="rating-cnt">(134)</span></div>
+        <div class="product-footer">
+          <div class="product-price"><span class="price-current">R119.99</span></div>
+          <label class="add-label" for="cart-toggle">+ Add</label>
+        </div>
+      </div>
+    </div>
+<div class="product-card">
+      <div class="product-badges"><span class="badge-pill badge-sale">−18%</span></div>
+      <div class="product-wish">🤍</div>
+      <div class="product-img-wrap">🍗</div>
+      <div class="product-body">
+        <div class="product-cat">Meat &amp; Poultry</div>
+        <div class="product-name">Chicken Breasts</div>
+        <div class="product-weight">4 pack · Skinless</div>
+        <div class="product-rating"><span class="stars">★★★★☆</span><span class="rating-val">4.7</span><span class="rating-cnt">(322)</span></div>
+        <div class="product-footer">
+          <div class="product-price"><span class="price-current">R64.99</span><span class="price-old">R79.00</span></div>
+          <label class="add-label" for="cart-toggle">+ Add</label>
+        </div>
+      </div>
+    </div>
+<div class="product-card">
+      
+      <div class="product-wish">🤍</div>
+      <div class="product-img-wrap">🌭</div>
+      <div class="product-body">
+        <div class="product-cat">Meat &amp; Poultry</div>
+        <div class="product-name">Beef Boerewors</div>
+        <div class="product-weight">500g · Traditional</div>
+        <div class="product-rating"><span class="stars">★★★★☆</span><span class="rating-val">4.9</span><span class="rating-cnt">(612)</span></div>
+        <div class="product-footer">
+          <div class="product-price"><span class="price-current">R54.99</span></div>
+          <label class="add-label" for="cart-toggle">+ Add</label>
+        </div>
+      </div>
+    </div>
+<div class="product-card">
+      
+      <div class="product-wish">🤍</div>
+      <div class="product-img-wrap">🥩</div>
+      <div class="product-body">
+        <div class="product-cat">Meat &amp; Poultry</div>
+        <div class="product-name">Beef Short Ribs</div>
+        <div class="product-weight">1kg · Braai Ready</div>
+        <div class="product-rating"><span class="stars">★★★★☆</span><span class="rating-val">4.8</span><span class="rating-cnt">(187)</span></div>
+        <div class="product-footer">
+          <div class="product-price"><span class="price-current">R139.99</span><span class="price-old">R169.00</span></div>
+          <label class="add-label" for="cart-toggle">+ Add</label>
+        </div>
+      </div>
+    </div>
+<div class="product-card">
+      <div class="product-badges"><span class="badge-pill badge-new">✨ New</span></div>
+      <div class="product-wish">🤍</div>
+      <div class="product-img-wrap">🍗</div>
+      <div class="product-body">
+        <div class="product-cat">Meat &amp; Poultry</div>
+        <div class="product-name">Duck Breasts</div>
+        <div class="product-weight">2×180g · French Style</div>
+        <div class="product-rating"><span class="stars">★★★★☆</span><span class="rating-val">4.6</span><span class="rating-cnt">(67)</span></div>
+        <div class="product-footer">
+          <div class="product-price"><span class="price-current">R149.99</span></div>
+          <label class="add-label" for="cart-toggle">+ Add</label>
+        </div>
+      </div>
+    </div>
+<div class="product-card">
+      
+      <div class="product-wish">🤍</div>
+      <div class="product-img-wrap">🥩</div>
+      <div class="product-body">
+        <div class="product-cat">Meat &amp; Poultry</div>
+        <div class="product-name">Beef Brisket</div>
+        <div class="product-weight">800g · Slow Cook</div>
+        <div class="product-rating"><span class="stars">★★★★☆</span><span class="rating-val">4.7</span><span class="rating-cnt">(93)</span></div>
+        <div class="product-footer">
+          <div class="product-price"><span class="price-current">R99.99</span><span class="price-old">R119.00</span></div>
+          <label class="add-label" for="cart-toggle">+ Add</label>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+</div>
+
+<footer>
+  <div class="footer-main">
+    <div class="footer-brand"><div class="logo"><div class="logo-icon" style="background:rgba(255,255,255,.1);">🌿</div><div><div class="logo-text">FreshMart</div><div class="logo-sub">Your Daily Market</div></div></div><p class="footer-tagline">From local farms to your door — fresh, fast, and fair. We partner with over 200 local suppliers daily.</p><div class="footer-socials"><div class="social-btn">📘</div><div class="social-btn">📸</div><div class="social-btn">🐦</div><div class="social-btn">▶️</div></div></div>
+    <div class="footer-col"><h4>Shop</h4><ul><li><a href="fruits-veg.html">Fruits &amp; Vegetables</a></li><li><a href="meat.html">Meat &amp; Poultry</a></li><li><a href="dairy.html">Dairy &amp; Eggs</a></li><li><a href="bakery.html">Bakery</a></li><li><a href="beverages.html">Beverages</a></li><li><a href="pantry.html">Pantry</a></li><li><a href="frozen.html">Frozen Foods</a></li><li><a href="specials.html">Specials</a></li></ul></div>
+    <div class="footer-col"><h4>Help</h4><ul><li><a href="#">Track My Order</a></li><li><a href="#">Delivery Info</a></li><li><a href="#">Returns</a></li><li><a href="#">Contact Us</a></li><li><a href="#">FAQs</a></li></ul></div>
+    <div class="footer-col"><h4>About</h4><ul><li><a href="#">About FreshMart</a></li><li><a href="#">Our Suppliers</a></li><li><a href="#">Sustainability</a></li><li><a href="#">Careers</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 FreshMart (Pty) Ltd. All rights reserved.</span><div class="footer-payments"><span style="font-size:.8rem;margin-right:.3rem;">We accept:</span><span class="pay-chip">VISA</span><span class="pay-chip">Mastercard</span><span class="pay-chip">PayFast</span><span class="pay-chip">EFT</span><span class="pay-chip">PayFlex</span></div></div>
+</footer>
+</body>
+</html>
